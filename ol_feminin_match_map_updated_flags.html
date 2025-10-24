@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_94739a0178e08990e17423a35c078b97 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_94739a0178e08990e17423a35c078b97" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_94739a0178e08990e17423a35c078b97 = L.map(
+                "map_94739a0178e08990e17423a35c078b97",
+                {
+                    center: [48.0, 2.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_d06fd9823c1c5ad1dfc0a9b730152358 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_d06fd9823c1c5ad1dfc0a9b730152358.addTo(map_94739a0178e08990e17423a35c078b97);
+        
+    
+            var marker_6d45fbdde1b969e091b63e94a512c922 = L.marker(
+                [47.322, 5.0415],
+                {
+}
+            ).addTo(map_94739a0178e08990e17423a35c078b97);
+        
+    
+        var icon_78ee116c8098c47a8de1dc4e1ec6bf34 = L.icon({
+  "iconUrl": "https://assets.stickpng.com/images/580b57fcd9996e24bc43c4ca.png",
+  "iconSize": [40, 40],
+});
+        
+    
+        var popup_6644f35e181fcfeb26aadbd4543a9b00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ad23c427965dd5ddc10022907fb61bf = $(`<div id="html_0ad23c427965dd5ddc10022907fb61bf" style="width: 100.0%; height: 100.0%;">Dijon<br>DFCO<br>06/12/2025 à 17h</div>`)[0];
+                popup_6644f35e181fcfeb26aadbd4543a9b00.setContent(html_0ad23c427965dd5ddc10022907fb61bf);
+            
+        
+
+        marker_6d45fbdde1b969e091b63e94a512c922.bindPopup(popup_6644f35e181fcfeb26aadbd4543a9b00)
+        ;
+
+        
+    
+    
+            marker_6d45fbdde1b969e091b63e94a512c922.bindTooltip(
+                `<div>
+                     Dijon
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_6d45fbdde1b969e091b63e94a512c922.setIcon(icon_78ee116c8098c47a8de1dc4e1ec6bf34);
+            
+    
+            var marker_7efa5b0304ca840bf9e74c0fcde7dfe5 = L.marker(
+                [53.4808, -2.2426],
+                {
+}
+            ).addTo(map_94739a0178e08990e17423a35c078b97);
+        
+    
+        var icon_6e2f32609f457f16feec39a8348a8149 = L.icon({
+  "iconUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/Manchester_United_FC_crest.svg/1200px-Manchester_United_FC_crest.svg.png",
+  "iconSize": [40, 40],
+});
+        
+    
+        var popup_d1f88fe019eefdcdc2356dc11385937e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d5e11b5a84a626c13622e1bd88bcec8 = $(`<div id="html_4d5e11b5a84a626c13622e1bd88bcec8" style="width: 100.0%; height: 100.0%;">Manchester<br>Man United<br>10/12/2025 à 21h</div>`)[0];
+                popup_d1f88fe019eefdcdc2356dc11385937e.setContent(html_4d5e11b5a84a626c13622e1bd88bcec8);
+            
+        
+
+        marker_7efa5b0304ca840bf9e74c0fcde7dfe5.bindPopup(popup_d1f88fe019eefdcdc2356dc11385937e)
+        ;
+
+        
+    
+    
+            marker_7efa5b0304ca840bf9e74c0fcde7dfe5.bindTooltip(
+                `<div>
+                     Manchester
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7efa5b0304ca840bf9e74c0fcde7dfe5.setIcon(icon_6e2f32609f457f16feec39a8348a8149);
+            
+    
+            var marker_02e1b1ccb076e3aeba59310a8ebba2c9 = L.marker(
+                [49.4944, 0.1079],
+                {
+}
+            ).addTo(map_94739a0178e08990e17423a35c078b97);
+        
+    
+        var icon_b5ec17b6652179fbca0c57875be0fede = L.icon({
+  "iconUrl": "https://images.seeklogo.com/logo-png/53/1/le-havre-athletic-club-logo-png_seeklogo-536700.png",
+  "iconSize": [40, 40],
+});
+        
+    
+        var popup_3b2050160b6574f55676bebc91a9839f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_417a1b637307fcaceaabd30fe4d0da75 = $(`<div id="html_417a1b637307fcaceaabd30fe4d0da75" style="width: 100.0%; height: 100.0%;">Le Havre<br>HAC<br>13/12/2025 à 21h</div>`)[0];
+                popup_3b2050160b6574f55676bebc91a9839f.setContent(html_417a1b637307fcaceaabd30fe4d0da75);
+            
+        
+
+        marker_02e1b1ccb076e3aeba59310a8ebba2c9.bindPopup(popup_3b2050160b6574f55676bebc91a9839f)
+        ;
+
+        
+    
+    
+            marker_02e1b1ccb076e3aeba59310a8ebba2c9.bindTooltip(
+                `<div>
+                     Le Havre
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_02e1b1ccb076e3aeba59310a8ebba2c9.setIcon(icon_b5ec17b6652179fbca0c57875be0fede);
+            
+    
+            var marker_0ce8b5fd2c45ded4ad38eacaf8bcc985 = L.marker(
+                [45.764, 4.8357],
+                {
+}
+            ).addTo(map_94739a0178e08990e17423a35c078b97);
+        
+    
+        var icon_4434f689f160d8c0de007fedbdcacdbc = L.icon({
+  "iconUrl": "https://www.footballkitarchive.com/static/logos/thumb/O69X5engzFKJT4R/olympique-lyonnais-feminin-2025-logo.png",
+  "iconSize": [40, 40],
+});
+        
+    
+        var popup_3932f3e678116b9f78ac7aeb3c92bfe5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_024ea7bcad989e204d96a1f05a9e7474 = $(`<div id="html_024ea7bcad989e204d96a1f05a9e7474" style="width: 100.0%; height: 100.0%;">Lyon<br>Atlético Madrid<br>17/12/2025 à 21h</div>`)[0];
+                popup_3932f3e678116b9f78ac7aeb3c92bfe5.setContent(html_024ea7bcad989e204d96a1f05a9e7474);
+            
+        
+
+        marker_0ce8b5fd2c45ded4ad38eacaf8bcc985.bindPopup(popup_3932f3e678116b9f78ac7aeb3c92bfe5)
+        ;
+
+        
+    
+    
+            marker_0ce8b5fd2c45ded4ad38eacaf8bcc985.bindTooltip(
+                `<div>
+                     Lyon
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0ce8b5fd2c45ded4ad38eacaf8bcc985.setIcon(icon_4434f689f160d8c0de007fedbdcacdbc);
+            
+</script>
+</html>
